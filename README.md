@@ -60,12 +60,13 @@
 - 打包（macOS）
     使用 PyInstaller 打包（單目錄模式）：
     pyinstaller app/main.py \
-    --name LotteryApp \
+    --name LotteryAppWeight \
     --windowed \
     --onedir \
     --clean \
     --add-data "app/db/schema.sql:db" \
     --add-data "assets:assets"
+
 
 
 - 使用說明
